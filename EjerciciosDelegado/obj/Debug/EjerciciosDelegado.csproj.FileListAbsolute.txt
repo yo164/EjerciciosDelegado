@@ -1,0 +1,8 @@
+C:\Users\fcobsan076\Desktop\Cchar\EjerciciosDelegado\EjerciciosDelegado\bin\Debug\EjerciciosDelegado.exe.config
+C:\Users\fcobsan076\Desktop\Cchar\EjerciciosDelegado\EjerciciosDelegado\bin\Debug\EjerciciosDelegado.exe
+C:\Users\fcobsan076\Desktop\Cchar\EjerciciosDelegado\EjerciciosDelegado\bin\Debug\EjerciciosDelegado.pdb
+C:\Users\fcobsan076\Desktop\Cchar\EjerciciosDelegado\EjerciciosDelegado\obj\Debug\EjerciciosDelegado.csproj.AssemblyReference.cache
+C:\Users\fcobsan076\Desktop\Cchar\EjerciciosDelegado\EjerciciosDelegado\obj\Debug\EjerciciosDelegado.csproj.CoreCompileInputs.cache
+C:\Users\fcobsan076\Desktop\Cchar\EjerciciosDelegado\EjerciciosDelegado\obj\Debug\EjerciciosDelegado.exe
+C:\Users\fcobsan076\Desktop\Cchar\EjerciciosDelegado\EjerciciosDelegado\obj\Debug\EjerciciosDelegado.pdb
+C:\Users\fcobsan076\Desktop\Cchar\EjerciciosDelegado\EjerciciosDelegado\obj\Debug\EjerciciosDelegado.exe.config
